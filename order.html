@@ -1,0 +1,67 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Online - Pizza Pizzaria</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header>
+        <h1>🍕 Order Online - Pizza Pizzaria 🍕</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="order.html">Order Online</a>
+        </nav>
+    </header>
+
+    <section class="order-section">
+        <h2>Build Your Order</h2>
+        <form id="orderForm">
+            <label for="pizzaType">Choose Your Pizza:</label>
+            <select id="pizzaType" name="pizzaType" required>
+                <option value="">-- Select a Pizza --</option>
+                <option value="Classic Cheese">Classic Cheese - $8.99</option>
+                <option value="Pepperoni Feast">Pepperoni Feast - $9.99</option>
+                <option value="Veggie Garden">Veggie Garden - $10.49</option>
+                <option value="BBQ Chicken">BBQ Chicken - $11.49</option>
+                <option value="Hawaiian Delight">Hawaiian Delight - $10.99</option>
+                <option value="Meat Lovers">Meat Lovers - $12.49</option>
+                <option value="Buffalo Chicken">Buffalo Chicken - $11.99</option>
+                <option value="Margherita">Margherita - $9.49</option>
+                <option value="White Pizza">White Pizza - $10.49</option>
+                <option value="Sausage Supreme">Sausage Supreme - $11.29</option>
+            </select>
+
+            <label for="size">Select Size:</label>
+            <select id="size" name="size" required>
+                <option value="">-- Select Size --</option>
+                <option value="Small">Small</option>
+                <option value="Medium">Medium (+$2)</option>
+                <option value="Large">Large (+$4)</option>
+            </select>
+
+            <label for="quantity">Quantity:</label>
+            <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+
+            <label for="instructions">Special Instructions:</label>
+            <textarea id="instructions" name="instructions" rows="3" placeholder="Extra cheese, no onions, etc."></textarea>
+
+            <button type="submit">Add to Cart</button>
+        </form>
+
+        <div id="orderSummary">
+            <h3>Your Order Summary</h3>
+            <ul id="cartItems"></ul>
+            <p><strong>Total:</strong> $<span id="totalPrice">0.00</span></p>
+            <button id="checkoutBtn">Checkout</button>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Pizza Pizzaria | Fresh from the oven!</p>
+    </footer>
+</body>
+</html>
+✅ 2. script.js

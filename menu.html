@@ -1,0 +1,185 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Pizza Pizzaria</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background-color: #ffe5b4;
+            font-family: Arial, sans-serif;
+            color: #333;
+            margin: 0;
+        }
+
+        header {
+            background-color: #e04f2e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        .menu {
+            padding: 20px;
+        }
+
+        /* Two pizzas per row */
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .pizza-item {
+            display: flex;
+            align-items: center;
+            background-color: #fff4e6;
+            border-radius: 15px;
+            padding: 15px;
+            box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .pizza-item:hover {
+            transform: scale(1.03);
+        }
+
+        .pizza-item img {
+            width: 120px;
+            height: 120px;
+            border-radius: 10px;
+            margin-right: 15px;
+            object-fit: cover;
+        }
+
+        .pizza-item h3 {
+            margin: 0;
+            color: #e04f2e;
+        }
+
+        .pizza-item p {
+            margin: 5px 0;
+        }
+
+        footer {
+            background-color: #e04f2e;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🍕 Pizza Pizzaria 🍕</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="order.html">Order Online</a>
+        </nav>
+    </header>
+
+    <section class="menu">
+        <h2>Our Delicious Menu</h2>
+        <div class="menu-grid">
+            <div class="pizza-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Pizza-3007395.jpg" alt="Cheese Pizza">
+                <div>
+                    <h3>Classic Cheese - $8.99</h3>
+                    <p>Rich mozzarella and tangy tomato sauce on a golden crust.</p>
+                </div>
+            </div>
+
+            <div class="pizza-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Supreme_pizza.jpg" alt="Pepperoni Pizza">
+                <div>
+                    <h3>Pepperoni Feast - $9.99</h3>
+                    <p>Double pepperoni, double cheese, and double flavor!</p>
+                </div>
+            </div>
+
+            <div class="pizza-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/d/d1/Veggie_pizza.jpg" alt="Veggie Pizza">
+                <div>
+                    <h3>Veggie Garden - $10.49</h3>
+                    <p>Bell peppers, onions, olives, and mushrooms for a healthy crunch.</p>
+                </div>
+            </div>
+
+            <div class="pizza-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/BBQ_Chicken_Pizza.jpg" alt="BBQ Chicken Pizza">
+                <div>
+                    <h3>BBQ Chicken - $11.49</h3>
+                    <p>Grilled chicken, smoky BBQ sauce, and red onions on a soft crust.</p>
+                </div>
+            </div>
+
+            <div class="pizza-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/89/Hawaiian_pizza_2.jpg" alt="Hawaiian Pizza">
+                <div>
+                    <h3>Hawaiian Delight - $10.99</h3>
+                    <p>Sweet pineapple, juicy ham, and melty mozzarella cheese.</p>
+                </div>
+            </div>
+
+            <div class="pizza-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Meat_lovers_pizza.jpg" alt="Meat Lovers Pizza">
+                <div>
+                    <h3>Meat Lovers - $12.49</h3>
+                    <p>Packed with pepperoni, sausage, bacon, and ground beef.</p>
+                </div>
+            </div>
+
+            <div class="pizza-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Buffalo_chicken_pizza.jpg" alt="Buffalo Chicken Pizza">
+                <div>
+                    <h3>Buffalo Chicken - $11.99</h3>
+                    <p>Spicy buffalo sauce, grilled chicken, and a drizzle of ranch.</p>
+                </div>
+            </div>
+
+            <div class="pizza-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Margherita_pizza.jpg" alt="Margherita Pizza">
+                <div>
+                    <h3>Margherita - $9.49</h3>
+                    <p>Fresh mozzarella, basil leaves, and tomato sauce — an Italian classic.</p>
+                </div>
+            </div>
+
+            <div class="pizza-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/White_pizza.jpg" alt="White Pizza">
+                <div>
+                    <h3>White Pizza - $10.49</h3>
+                    <p>Creamy garlic sauce topped with ricotta, mozzarella, and parmesan.</p>
+                </div>
+            </div>
+
+            <div class="pizza-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Sausage_pizza.jpg" alt="Sausage Pizza">
+                <div>
+                    <h3>Sausage Supreme - $11.29</h3>
+                    <p>Loaded with Italian sausage, onions, peppers, and cheese.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Pizza Pizzaria | Fresh from the oven!</p>
+    </footer>
+</body>
+</html>
